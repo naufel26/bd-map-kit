@@ -2,7 +2,7 @@
 
 The 64 districts and 8 divisions of Bangladesh as SVGs, JSON data, GeoJSON, a dependency-free JS
 module and a React component. Bangla names include the spelling variants found in news text.
-Taken from the Matra News reel infographics.
+Taken from the reel infographics of [Matra News](https://matra365.com).
 
 ![preview](preview.png)
 
