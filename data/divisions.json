@@ -1,0 +1,228 @@
+[
+ {
+  "key": "dhaka",
+  "en": "Dhaka",
+  "bn": "ঢাকা",
+  "bnAliases": [
+   "ঢাকা"
+  ],
+  "districts": [
+   "dhaka",
+   "faridpur",
+   "gazipur",
+   "gopalganj",
+   "kishoreganj",
+   "madaripur",
+   "manikganj",
+   "munshiganj",
+   "narayanganj",
+   "narsingdi",
+   "rajbari",
+   "shariatpur",
+   "tangail"
+  ],
+  "bbox": [
+   276,
+   432,
+   695,
+   885
+  ],
+  "centroid": [
+   480,
+   678
+  ]
+ },
+ {
+  "key": "chattogram",
+  "en": "Chattogram",
+  "bn": "চট্টগ্রাম",
+  "bnAliases": [
+   "চট্টগ্রাম",
+   "চট্টগ্রাম"
+  ],
+  "districts": [
+   "bandarban",
+   "brahmanbaria",
+   "chandpur",
+   "chattogram",
+   "coxsbazar",
+   "cumilla",
+   "feni",
+   "khagrachhari",
+   "lakshmipur",
+   "noakhali",
+   "rangamati"
+  ],
+  "bbox": [
+   542,
+   554,
+   1000,
+   1414
+  ],
+  "centroid": [
+   748,
+   897
+  ]
+ },
+ {
+  "key": "rajshahi",
+  "en": "Rajshahi",
+  "bn": "রাজশাহী",
+  "bnAliases": [
+   "রাজশাহী"
+  ],
+  "districts": [
+   "bogura",
+   "chapainawabganj",
+   "joypurhat",
+   "naogaon",
+   "natore",
+   "pabna",
+   "rajshahi",
+   "sirajganj"
+  ],
+  "bbox": [
+   0,
+   317,
+   389,
+   661
+  ],
+  "centroid": [
+   217,
+   472
+  ]
+ },
+ {
+  "key": "khulna",
+  "en": "Khulna",
+  "bn": "খুলনা",
+  "bnAliases": [
+   "খুলনা"
+  ],
+  "districts": [
+   "bagerhat",
+   "chuadanga",
+   "jashore",
+   "jhenaidah",
+   "khulna",
+   "kushtia",
+   "magura",
+   "meherpur",
+   "narail",
+   "satkhira"
+  ],
+  "bbox": [
+   117,
+   571,
+   420,
+   1166
+  ],
+  "centroid": [
+   256,
+   829
+  ]
+ },
+ {
+  "key": "barishal",
+  "en": "Barishal",
+  "bn": "বরিশাল",
+  "bnAliases": [
+   "বরিশাল"
+  ],
+  "districts": [
+   "barguna",
+   "barishal",
+   "bhola",
+   "jhalokathi",
+   "patuakhali",
+   "pirojpur"
+  ],
+  "bbox": [
+   396,
+   834,
+   645,
+   1131
+  ],
+  "centroid": [
+   494,
+   986
+  ]
+ },
+ {
+  "key": "sylhet",
+  "en": "Sylhet",
+  "bn": "সিলেট",
+  "bnAliases": [
+   "সিলেট"
+  ],
+  "districts": [
+   "habiganj",
+   "moulvibazar",
+   "sunamganj",
+   "sylhet"
+  ],
+  "bbox": [
+   625,
+   334,
+   961,
+   622
+  ],
+  "centroid": [
+   782,
+   462
+  ]
+ },
+ {
+  "key": "rangpur",
+  "en": "Rangpur",
+  "bn": "রংপুর",
+  "bnAliases": [
+   "রংপুর"
+  ],
+  "districts": [
+   "dinajpur",
+   "gaibandha",
+   "kurigram",
+   "lalmonirhat",
+   "nilphamari",
+   "panchagarh",
+   "rangpur",
+   "thakurgaon"
+  ],
+  "bbox": [
+   17,
+   0,
+   402,
+   374
+  ],
+  "centroid": [
+   218,
+   182
+  ]
+ },
+ {
+  "key": "mymensingh",
+  "en": "Mymensingh",
+  "bn": "ময়মনসিংহ",
+  "bnAliases": [
+   "ময়মনসিংহ",
+   "ময়মনসিংহ"
+  ],
+  "districts": [
+   "jamalpur",
+   "mymensingh",
+   "netrokona",
+   "sherpur"
+  ],
+  "bbox": [
+   349,
+   281,
+   692,
+   559
+  ],
+  "centroid": [
+   495,
+   408
+  ]
+ }
+]

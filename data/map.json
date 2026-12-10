@@ -1,0 +1,9 @@
+{
+ "width": 1000,
+ "height": 1414,
+ "projection": "equirectangular, x scaled by cos(23.800°)",
+ "creditEn": "Map data: Bangladesh Bureau of Statistics / OCHA ROAP via geoBoundaries (CC BY 3.0 IGO)",
+ "creditBn": "মানচিত্র: BBS/OCHA, geoBoundaries (CC BY 3.0 IGO)",
+ "source": "https://www.geoboundaries.org (BGD ADM2, simplified)",
+ "license": "CC BY 3.0 IGO"
+}
